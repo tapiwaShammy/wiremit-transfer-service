@@ -1,5 +1,4 @@
 
-# Wiremit Transfer Service
 
 A money transfer backend API developed as part of the Wiremit Graduate Trainee Engineering Practical Assessment.
 
